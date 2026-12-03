@@ -1,4 +1,4 @@
-1. Audio Processing
+## Audio Processing
 
 This section demonstrates the application of the Discrete Fourier Transform (DFT) in audio signal analysis.
 
@@ -20,7 +20,7 @@ The implementation generates a visualization comparing the original audio signal
 
 
 
-2. Image Processing
+## Image Processing
 This section demonstrates the application of the 2D Fourier Transform in image processing.
 
 Implementation:
@@ -40,7 +40,7 @@ The implementation generates visual comparisons of the original image, its frequ
 
 
 
-3. Heat Diffusion Using Fourier Transform
+## Heat Diffusion Using Fourier Transform
 
 This implementation simulates heat diffusion in a one-dimensional electronic component using Python.
 
